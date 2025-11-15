@@ -1,0 +1,441 @@
+Asset,Name,Sector,Capitalization,SectorCode
+MMM,3M Company,Industrials,56436047872,0
+AOS,A. O. Smith Corporation,Industrials,10544479232,0
+ABT,Abbott Laboratories,Healthcare,185545965568,1
+ABBV,AbbVie Inc.,Healthcare,243154468864,1
+ACN,Accenture plc,Technology,200609497088,2
+ATVI,"Activision Blizzard, Inc.",Communication Services,64378556416,3
+AYI,"Acuity Brands, Inc.",Industrials,5240359936,0
+ADBE,Adobe Inc.,Technology,222863982592,2
+AAP,"Advance Auto Parts, Inc.",Consumer Cyclical,4040996608,4
+AMD,"Advanced Micro Devices, Inc.",Technology,191520129024,2
+AES,The AES Corporation,Utilities,14062749696,5
+AMG,"Affiliated Managers Group, Inc.",Financial Services,5334777856,6
+AFL,Aflac Incorporated,Financial Services,40966594560,6
+A,"Agilent Technologies, Inc.",Healthcare,34901630976,1
+APD,"Air Products and Chemicals, Inc.",Basic Materials,64260182016,7
+AKAM,"Akamai Technologies, Inc.",Technology,13801677824,2
+ALK,"Alaska Air Group, Inc.",Industrials,6332873216,0
+ALB,Albemarle Corporation,Basic Materials,27247765504,7
+ARE,"Alexandria Real Estate Equities, Inc.",Real Estate,19730515968,8
+ALGN,"Align Technology, Inc.",Healthcare,25360029696,1
+ALLE,Allegion plc,Industrials,10397059072,0
+LNT,Alliant Energy Corporation,Utilities,13313508352,5
+ALL,The Allstate Corporation,Financial Services,28548356096,6
+GOOGL,Alphabet Inc.,Communication Services,1566102781952,3
+GOOG,Alphabet Inc.,Communication Services,1568919388160,3
+MO,"Altria Group, Inc.",Consumer Defensive,77595688960,9
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,1290553131008,4
+AEE,Ameren Corporation,Utilities,21765031936,5
+AEP,"American Electric Power Company, Inc.",Utilities,43520434176,5
+AXP,American Express Company,Financial Services,125912465408,6
+AIG,"American International Group, Inc.",Financial Services,40588070912,6
+AMT,American Tower Corporation,Real Estate,88571478016,8
+AWK,"American Water Works Company, Inc.",Utilities,28828723200,5
+AMP,"Ameriprise Financial, Inc.",Financial Services,33913524224,6
+ABC,AmerisourceBergen Corporation,Healthcare,37298896896,1
+AME,"AMETEK, Inc.",Industrials,35801985024,0
+AMGN,Amgen Inc.,Healthcare,122141810688,1
+APH,Amphenol Corporation,Technology,48250605568,2
+ADI,"Analog Devices, Inc.",Technology,94256553984,2
+ANSS,"ANSYS, Inc.",Technology,28711753728,2
+AON,Aon plc,Financial Services,67186724864,6
+APA,APA Corporation,Energy,10338066432,10
+AAPL,Apple Inc.,Technology,2909966696448,2
+AMAT,"Applied Materials, Inc.",Technology,116321755136,2
+APTV,Aptiv PLC,Consumer Cyclical,27093880832,4
+ADM,Archer-Daniels-Midland Company,Consumer Defensive,40346562560,9
+AJG,Arthur J. Gallagher & Co.,Financial Services,45343023104,6
+AIZ,"Assurant, Inc.",Financial Services,6878348800,6
+T,AT&T Inc.,Communication Services,112811220992,3
+ADSK,"Autodesk, Inc.",Technology,45307777024,2
+ADP,"Automatic Data Processing, Inc.",Industrials,91002732544,0
+AZO,"AutoZone, Inc.",Consumer Cyclical,44537942016,4
+AVB,"AvalonBay Communities, Inc.",Real Estate,27008210944,8
+AVY,Avery Dennison Corporation,Consumer Cyclical,13629555712,4
+BAC,Bank of America Corporation,Financial Services,230069370880,6
+BAX,Baxter International Inc.,Healthcare,22732898304,1
+BDX,"Becton, Dickinson and Company",Healthcare,72841330688,1
+BBY,"Best Buy Co., Inc.",Consumer Cyclical,17199390720,4
+BIIB,Biogen Inc.,Healthcare,42523754496,1
+BLK,"BlackRock, Inc.",Financial Services,103478755328,6
+HRB,"H&R Block, Inc.",Consumer Cyclical,5010143744,4
+BA,The Boeing Company,Industrials,127760515072,0
+BWA,BorgWarner Inc.,Consumer Cyclical,10872562688,4
+BXP,"Boston Properties, Inc.",Real Estate,8486342144,8
+BSX,Boston Scientific Corporation,Healthcare,77693304832,1
+BHF,"Brighthouse Financial, Inc.",Financial Services,3003373568,6
+BMY,Bristol-Myers Squibb Company,Healthcare,138719133696,1
+CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,10789237760,0
+CDNS,"Cadence Design Systems, Inc.",Technology,63407210496,2
+CPB,Campbell Soup Company,Consumer Defensive,13649633280,9
+COF,Capital One Financial Corporation,Financial Services,41662672896,6
+CAH,"Cardinal Health, Inc.",Healthcare,23229704192,1
+KMX,"CarMax, Inc.",Consumer Cyclical,12424527872,4
+CCL,Carnival Corporation & plc,Consumer Cyclical,20714838016,4
+CBOE,"Cboe Global Markets, Inc.",Financial Services,14450969600,6
+CNC,Centene Corporation,Healthcare,36174852096,1
+CNP,"CenterPoint Energy, Inc.",Utilities,18350323712,5
+CF,"CF Industries Holdings, Inc.",Basic Materials,13991249920,7
+SCHW,The Charles Schwab Corporation,Financial Services,98154758144,6
+CHTR,"Charter Communications, Inc.",Communication Services,49969819648,3
+CVX,Chevron Corporation,Energy,291168256000,10
+CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,56553574400,4
+CB,Chubb Limited,Financial Services,80047415296,6
+CHD,"Church & Dwight Co., Inc.",Consumer Defensive,23065849856,9
+CI,The Cigna Group,Healthcare,79900229632,1
+CINF,Cincinnati Financial Corporation,Financial Services,15553081344,6
+CTAS,Cintas Corporation,Industrials,49268518912,0
+CSCO,"Cisco Systems, Inc.",Technology,210069340160,2
+C,Citigroup Inc.,Financial Services,92684763136,6
+CFG,"Citizens Financial Group, Inc.",Financial Services,13164474368,6
+CME,CME Group Inc.,Financial Services,65716883456,6
+CMS,CMS Energy Corporation,Utilities,17537275904,5
+KO,The Coca-Cola Company,Consumer Defensive,264923758592,9
+CTSH,Cognizant Technology Solutions Corporation,Technology,32803311616,2
+CL,Colgate-Palmolive Company,Consumer Defensive,64391069696,9
+CMCSA,Comcast Corporation,Communication Services,169421242368,3
+CMA,Comerica Incorporated,Financial Services,5570957824,6
+CAG,"Conagra Brands, Inc.",Consumer Defensive,16329296896,9
+COP,ConocoPhillips,Energy,123462426624,10
+ED,"Consolidated Edison, Inc.",Utilities,31888609280,5
+STZ,"Constellation Brands, Inc.",Consumer Defensive,44666576896,9
+GLW,Corning Incorporated,Technology,29669537792,2
+COST,Costco Wholesale Corporation,Consumer Defensive,230304022528,9
+COTY,Coty Inc.,Consumer Defensive,10412651520,9
+CCI,Crown Castle Inc.,Real Estate,48766304256,8
+CSX,CSX Corporation,Industrials,66907676672,0
+CMI,Cummins Inc.,Industrials,33002350592,0
+CVS,CVS Health Corporation,Healthcare,88036990976,1
+DHI,"D.R. Horton, Inc.",Consumer Cyclical,40355520512,4
+DHR,Danaher Corporation,Healthcare,174586904576,1
+DRI,"Darden Restaurants, Inc.",Consumer Cyclical,20052447232,4
+DVA,DaVita Inc.,Healthcare,8880437248,1
+DE,Deere & Company,Industrials,119616479232,0
+DAL,"Delta Air Lines, Inc.",Industrials,27302533120,0
+XRAY,DENTSPLY SIRONA Inc.,Healthcare,8333387264,1
+DVN,Devon Energy Corporation,Energy,30974857216,10
+DLR,"Digital Realty Trust, Inc.",Real Estate,31240163328,8
+DFS,Discover Financial Services,Financial Services,29338380288,6
+DISH,DISH Network Corporation,Communication Services,3531191040,3
+DG,Dollar General Corporation,Consumer Defensive,36189073408,9
+DLTR,"Dollar Tree, Inc.",Consumer Defensive,30091364352,9
+D,"Dominion Energy, Inc.",Utilities,44446982144,5
+DOV,Dover Corporation,Industrials,20058828800,0
+DTE,DTE Energy Company,Utilities,23329476608,5
+DUK,Duke Energy Corporation,Utilities,70090801152,5
+DXC,DXC Technology Company,Technology,5763165184,2
+EMN,Eastman Chemical Company,Basic Materials,9563140096,7
+ETN,Eaton Corporation plc,Industrials,77420077056,0
+EBAY,eBay Inc.,Consumer Cyclical,23977607168,4
+ECL,Ecolab Inc.,Basic Materials,51420614656,7
+EIX,Edison International,Utilities,26337740800,5
+EW,Edwards Lifesciences Corporation,Healthcare,55717498880,1
+EA,Electronic Arts Inc.,Communication Services,34473525248,3
+EMR,Emerson Electric Co.,Industrials,49594773504,0
+ETR,Entergy Corporation,Utilities,21045319680,5
+EOG,"EOG Resources, Inc.",Energy,64527495168,10
+EQT,EQT Corporation,Energy,14212570112,10
+EFX,Equifax Inc.,Industrials,27933396992,0
+EQIX,"Equinix, Inc.",Real Estate,72970616832,8
+EQR,Equity Residential,Real Estate,25022885888,8
+ESS,"Essex Property Trust, Inc.",Real Estate,15560833024,8
+EL,The Estée Lauder Companies Inc.,Consumer Defensive,70606938112,9
+RE,"Everest Re Group, Ltd.",Financial Services,15314277376,6
+ES,Eversource Energy,Utilities,24642197504,5
+EXC,Exelon Corporation,Utilities,40518742016,5
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,15837523968,4
+EXPD,"Expeditors International of Washington, Inc.",Industrials,17691785216,0
+EXR,Extra Space Storage Inc.,Real Estate,20457564160,8
+XOM,Exxon Mobil Corporation,Energy,415294914560,10
+FFIV,"F5, Inc.",Technology,9018196992,2
+FAST,Fastenal Company,Industrials,32406632448,0
+FRT,Federal Realty Investment Trust,Real Estate,7742863872,8
+FDX,FedEx Corporation,Industrials,58225688576,0
+FIS,"Fidelity National Information Services, Inc.",Technology,32376682496,2
+FITB,Fifth Third Bancorp,Financial Services,18168311808,6
+FE,FirstEnergy Corp.,Utilities,22506766336,5
+FLS,Flowserve Corporation,Industrials,4742347776,0
+FLR,Fluor Corporation,Industrials,4145278720,0
+FMC,FMC Corporation,Basic Materials,13174949888,7
+FL,"Foot Locker, Inc.",Consumer Cyclical,2497436672,4
+F,Ford Motor Company,Consumer Cyclical,56890949632,4
+FTV,Fortive Corporation,Technology,25149554688,2
+BEN,"Franklin Resources, Inc.",Financial Services,13222782976,6
+FCX,Freeport-McMoRan Inc.,Basic Materials,56471625728,7
+GPS,"The Gap, Inc.",Consumer Cyclical,3294109952,4
+GRMN,Garmin Ltd.,Technology,20165791744,2
+IT,"Gartner, Inc.",Technology,27936851968,2
+GD,General Dynamics Corporation,Industrials,59116666880,0
+GE,General Electric Company,Industrials,113410916352,0
+GIS,"General Mills, Inc.",Consumer Defensive,47364222976,9
+GM,General Motors Company,Consumer Cyclical,51879276544,4
+GPC,Genuine Parts Company,Consumer Cyclical,22424948736,4
+GILD,"Gilead Sciences, Inc.",Healthcare,96931569664,1
+GPN,Global Payments Inc.,Industrials,26467731456,0
+GT,The Goodyear Tire & Rubber Company,Consumer Cyclical,3814940928,4
+GWW,"W.W. Grainger, Inc.",Industrials,36656021504,0
+HAL,Halliburton Company,Energy,28401098752,10
+HBI,Hanesbrands Inc.,Consumer Cyclical,1649781504,4
+HOG,"Harley-Davidson, Inc.",Consumer Cyclical,4883527168,4
+HIG,"The Hartford Financial Services Group, Inc.",Financial Services,21902592000,6
+HAS,"Hasbro, Inc.",Consumer Cyclical,8520294912,4
+HCA,"HCA Healthcare, Inc.",Healthcare,78482882560,1
+HP,"Helmerich & Payne, Inc.",Energy,3473528064,10
+HSIC,"Henry Schein, Inc.",Healthcare,10203823104,1
+HES,Hess Corporation,Energy,40641404928,10
+HPE,Hewlett Packard Enterprise Company,Technology,21968754688,2
+HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,36949868544,4
+HOLX,"Hologic, Inc.",Healthcare,20227291136,1
+HD,"The Home Depot, Inc.",Consumer Cyclical,303031582720,4
+HON,Honeywell International Inc.,Industrials,133401665536,0
+HRL,Hormel Foods Corporation,Consumer Defensive,22276808704,9
+HST,"Host Hotels & Resorts, Inc.",Real Estate,11813713920,8
+HPQ,HP Inc.,Technology,29736431616,2
+HUM,Humana Inc.,Healthcare,55814180864,1
+HBAN,Huntington Bancshares Incorporated,Financial Services,15475499008,6
+HII,"Huntington Ingalls Industries, Inc.",Industrials,8714920960,0
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,40026619904,1
+ITW,Illinois Tool Works Inc.,Industrials,74170564608,0
+ILMN,"Illumina, Inc.",Healthcare,31956754432,1
+INCY,Incyte Corporation,Healthcare,13775683584,1
+IR,Ingersoll Rand Inc.,Industrials,25937760256,0
+INTC,Intel Corporation,Technology,145984995328,2
+ICE,"Intercontinental Exchange, Inc.",Financial Services,62800281600,6
+IBM,International Business Machines Corporation,Technology,123457806336,2
+IP,International Paper Company,Consumer Cyclical,10939236352,4
+IPG,"The Interpublic Group of Companies, Inc.",Communication Services,15229001728,3
+IFF,International Flavors & Fragrances Inc.,Basic Materials,20205758464,7
+INTU,Intuit Inc.,Technology,127463710720,2
+ISRG,"Intuitive Surgical, Inc.",Healthcare,114870976512,1
+IVZ,Invesco Ltd.,Financial Services,7578115584,6
+IQV,IQVIA Holdings Inc.,Healthcare,39880044544,1
+IRM,Iron Mountain Incorporated,Real Estate,16170496000,8
+JBHT,"J.B. Hunt Transport Services, Inc.",Industrials,18028533760,0
+SJM,The J. M. Smucker Company,Consumer Defensive,16138292224,9
+JNJ,Johnson & Johnson,Healthcare,426529554432,1
+JCI,Johnson Controls International plc,Industrials,45076701184,0
+JPM,JPMorgan Chase & Co.,Financial Services,416513982464,6
+JNPR,"Juniper Networks, Inc.",Technology,10130148352,2
+K,Kellogg Company,Consumer Defensive,22471215104,9
+KEY,KeyCorp,Financial Services,9212350464,6
+KMB,Kimberly-Clark Corporation,Consumer Defensive,46015393792,9
+KIM,Kimco Realty Corporation,Real Estate,11920522240,8
+KMI,"Kinder Morgan, Inc.",Energy,37452013568,10
+KLAC,KLA Corporation,Technology,63722082304,2
+KSS,Kohl's Corporation,Consumer Cyclical,2498250752,4
+KHC,The Kraft Heinz Company,Consumer Defensive,44941524992,9
+KR,The Kroger Co.,Consumer Defensive,32889808896,9
+LH,Laboratory Corporation of America Holdings,Healthcare,20508241920,1
+LRCX,Lam Research Corporation,Technology,82522382336,2
+LEG,"Leggett & Platt, Incorporated",Consumer Cyclical,4031962624,4
+LEN,Lennar Corporation,Consumer Cyclical,34669268992,4
+LNC,Lincoln National Corporation,Financial Services,4111805952,6
+LKQ,LKQ Corporation,Consumer Cyclical,14489790464,4
+LMT,Lockheed Martin Corporation,Industrials,116086104064,0
+L,Loews Corporation,Financial Services,13238594560,6
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,126255464448,4
+LYB,LyondellBasell Industries N.V.,Basic Materials,29095757824,7
+MTB,M&T Bank Corporation,Financial Services,20269314048,6
+MAC,The Macerich Company,Real Estate,2438776832,8
+M,"Macy's, Inc.",Consumer Cyclical,4295072768,4
+MRO,Marathon Oil Corporation,Energy,14093722624,10
+MPC,Marathon Petroleum Corporation,Energy,47704199168,10
+MAR,"Marriott International, Inc.",Consumer Cyclical,52719886336,4
+MMC,"Marsh & McLennan Companies, Inc.",Financial Services,89569239040,6
+MLM,"Martin Marietta Materials, Inc.",Basic Materials,26657120256,7
+MAS,Masco Corporation,Industrials,12607234048,0
+MA,Mastercard Incorporated,Financial Services,355000778752,6
+MAT,"Mattel, Inc.",Consumer Cyclical,6417240064,4
+MKC,"McCormick & Company, Incorporated",Consumer Defensive,24910243840,9
+MCD,McDonald's Corporation,Consumer Cyclical,213946761216,4
+MCK,McKesson Corporation,Healthcare,55605043200,1
+MDT,Medtronic plc,Healthcare,118362243072,1
+MRK,"Merck & Co., Inc.",Healthcare,279702011904,1
+MET,"MetLife, Inc.",Financial Services,41752559616,6
+MTD,Mettler-Toledo International Inc.,Healthcare,28269533184,1
+MGM,MGM Resorts International,Consumer Cyclical,15665185792,4
+MCHP,Microchip Technology Incorporated,Technology,46024953856,2
+MU,"Micron Technology, Inc.",Technology,73214697472,2
+MSFT,Microsoft Corporation,Technology,2513567219712,2
+MAA,"Mid-America Apartment Communities, Inc.",Real Estate,18406318080,8
+MHK,"Mohawk Industries, Inc.",Consumer Cyclical,6425271808,4
+TAP,Molson Coors Beverage Company,Consumer Defensive,14402249728,9
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,99769131008,9
+MNST,Monster Beverage Corporation,Consumer Defensive,61085999104,9
+MCO,Moody's Corporation,Financial Services,62424866816,6
+MS,Morgan Stanley,Financial Services,144848633856,6
+MSI,"Motorola Solutions, Inc.",Technology,46811488256,2
+NDAQ,"Nasdaq, Inc.",Financial Services,25333288960,6
+NOV,NOV Inc.,Energy,6071239168,10
+NAVI,Navient Corporation,Financial Services,2309250816,6
+NTAP,"NetApp, Inc.",Technology,15471350784,2
+NFLX,"Netflix, Inc.",Communication Services,193241972736,3
+NWL,Newell Brands Inc.,Consumer Defensive,3424607232,9
+NEM,Newmont Corporation,Basic Materials,34252904448,7
+NWSA,News Corporation,Communication Services,10973543424,3
+NWS,News Corporation,Communication Services,10973558784,3
+NEE,"NextEra Energy, Inc.",Utilities,151270883328,5
+NKE,"NIKE, Inc.",Consumer Cyclical,168361885696,4
+NI,NiSource Inc.,Utilities,11243575296,5
+JWN,"Nordstrom, Inc.",Consumer Cyclical,3057081344,4
+NSC,Norfolk Southern Corporation,Industrials,50171854848,0
+NTRS,Northern Trust Corporation,Financial Services,15294387200,6
+NOC,Northrop Grumman Corporation,Industrials,68995620864,0
+NCLH,Norwegian Cruise Line Holdings Ltd.,Consumer Cyclical,8182142976,4
+NRG,"NRG Energy, Inc.",Utilities,7717376512,5
+NUE,Nucor Corporation,Basic Materials,37562863616,7
+NVDA,NVIDIA Corporation,Technology,1082057621504,2
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,55855779840,4
+OXY,Occidental Petroleum Corporation,Energy,51034566656,10
+OMC,Omnicom Group Inc.,Communication Services,18684579840,3
+ORCL,Oracle Corporation,Technology,329483616256,2
+PCAR,PACCAR Inc,Industrials,40640966656,0
+PKG,Packaging Corporation of America,Consumer Cyclical,11842271232,4
+PH,Parker-Hannifin Corporation,Industrials,47706869760,0
+PDCO,"Patterson Companies, Inc.",Healthcare,2761228032,1
+PAYX,"Paychex, Inc.",Industrials,40463527936,0
+PYPL,"PayPal Holdings, Inc.",Financial Services,76861259776,6
+PNR,Pentair plc,Industrials,10019062784,0
+PEP,"PepsiCo, Inc.",Consumer Defensive,255299731456,9
+PKI,"Revvity, Inc.",Healthcare,14455820288,1
+PRGO,Perrigo Company plc,Healthcare,4586198016,1
+PFE,Pfizer Inc.,Healthcare,222086496256,1
+PCG,PG&E Corporation,Utilities,39573311488,5
+PM,Philip Morris International Inc.,Consumer Defensive,147179601920,9
+PSX,Phillips 66,Energy,42894422016,10
+PNW,Pinnacle West Capital Corporation,Utilities,9358343168,5
+PXD,Pioneer Natural Resources Company,Energy,47177273344,10
+PNC,"The PNC Financial Services Group, Inc.",Financial Services,50543783936,6
+RL,Ralph Lauren Corporation,Consumer Cyclical,8069631488,4
+PPG,"PPG Industries, Inc.",Basic Materials,33438486528,7
+PPL,PPL Corporation,Utilities,19679717376,5
+PFG,"Principal Financial Group, Inc.",Financial Services,17722574848,6
+PG,The Procter & Gamble Company,Consumer Defensive,349208674304,9
+PGR,The Progressive Corporation,Financial Services,75797585920,6
+PLD,"Prologis, Inc.",Real Estate,111591628800,8
+PRU,"Prudential Financial, Inc.",Financial Services,31043250176,6
+PEG,Public Service Enterprise Group Incorporated,Utilities,30945808384,5
+PSA,Public Storage,Real Estate,50248740864,8
+PHM,"PulteGroup, Inc.",Consumer Cyclical,16715012096,4
+PVH,PVH Corp.,Consumer Cyclical,5164109312,4
+QRVO,"Qorvo, Inc.",Technology,10156005376,2
+QCOM,QUALCOMM Incorporated,Technology,133479481344,2
+PWR,"Quanta Services, Inc.",Industrials,26966441984,0
+DGX,Quest Diagnostics Incorporated,Healthcare,15461722112,1
+RRC,Range Resources Corporation,Energy,6898366976,10
+RJF,"Raymond James Financial, Inc.",Financial Services,20953759744,6
+O,Realty Income Corporation,Real Estate,40615485440,8
+REG,Regency Centers Corporation,Real Estate,10417688576,8
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,85706555392,1
+RF,Regions Financial Corporation,Financial Services,16767618048,6
+RSG,"Republic Services, Inc.",Industrials,46136049664,0
+RMD,ResMed Inc.,Healthcare,31856111616,1
+RHI,Robert Half International Inc.,Industrials,7711520256,0
+ROK,"Rockwell Automation, Inc.",Industrials,36230426624,0
+ROP,"Roper Technologies, Inc.",Technology,48579305472,2
+ROST,"Ross Stores, Inc.",Consumer Cyclical,36545576960,4
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,24704192512,4
+SPGI,S&P Global Inc.,Financial Services,125702266880,6
+CRM,"Salesforce, Inc.",Technology,211328778240,2
+SBAC,SBA Communications Corporation,Real Estate,24332939264,8
+SLB,Schlumberger Limited,Energy,67361095680,10
+STX,Seagate Technology Holdings plc,Technology,12959192064,2
+SEE,Sealed Air Corporation,Consumer Cyclical,5740787200,4
+SRE,Sempra,Utilities,46389288960,5
+SHW,The Sherwin-Williams Company,Basic Materials,64052137984,7
+SIG,Signet Jewelers Limited,Consumer Cyclical,2844407296,4
+SPG,"Simon Property Group, Inc.",Real Estate,41443692544,8
+SWKS,"Skyworks Solutions, Inc.",Technology,17077332992,2
+SLG,SL Green Realty Corp.,Real Estate,1676570368,8
+SNA,Snap-on Incorporated,Industrials,14451439616,0
+SO,The Southern Company,Utilities,76698730496,5
+LUV,Southwest Airlines Co.,Industrials,20512167936,0
+SWK,"Stanley Black & Decker, Inc.",Industrials,13687921664,0
+SBUX,Starbucks Corporation,Consumer Cyclical,116095926272,4
+STT,State Street Corporation,Financial Services,24454389760,6
+SRCL,"Stericycle, Inc.",Industrials,4215510016,0
+SYK,Stryker Corporation,Healthcare,113047257088,1
+SYF,Synchrony Financial,Financial Services,14018556928,6
+SNPS,"Synopsys, Inc.",Technology,66265681920,2
+SYY,Sysco Corporation,Consumer Defensive,36791140352,9
+TROW,"T. Rowe Price Group, Inc.",Financial Services,25253120000,6
+TPR,"Tapestry, Inc.",Consumer Cyclical,10076259328,4
+TGT,Target Corporation,Consumer Defensive,61258244096,9
+TEL,TE Connectivity Ltd.,Technology,42606702592,2
+FTI,TechnipFMC plc,Energy,6716173312,10
+TXN,Texas Instruments Incorporated,Technology,158258561024,2
+TXT,Textron Inc.,Industrials,13322980352,0
+BK,The Bank of New York Mellon Corporation,Financial Services,35005984768,6
+CLX,The Clorox Company,Consumer Defensive,19219822592,9
+COO,"The Cooper Companies, Inc.",Healthcare,18274850816,1
+HSY,The Hershey Company,Consumer Defensive,52828966912,9
+MOS,The Mosaic Company,Basic Materials,11547429888,7
+TRV,"The Travelers Companies, Inc.",Financial Services,40550322176,6
+DIS,The Walt Disney Company,Communication Services,164000169984,3
+TMO,Thermo Fisher Scientific Inc.,Healthcare,203429265408,1
+TJX,"The TJX Companies, Inc.",Consumer Cyclical,92387409920,4
+TSCO,Tractor Supply Company,Consumer Cyclical,23777351680,4
+TDG,TransDigm Group Incorporated,Industrials,45126893568,0
+TRIP,"Tripadvisor, Inc.",Consumer Cyclical,2346236160,4
+TSN,"Tyson Foods, Inc.",Consumer Defensive,17720096768,9
+USB,U.S. Bancorp,Financial Services,51475460096,6
+UDR,"UDR, Inc.",Real Estate,23577663488,8
+ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,22265796608,4
+UAA,"Under Armour, Inc.",Consumer Cyclical,3212727296,4
+UA,"Under Armour, Inc.",Consumer Cyclical,3212727808,4
+UNP,Union Pacific Corporation,Industrials,122780377088,0
+UAL,"United Airlines Holdings, Inc.",Industrials,17283966976,0
+UNH,UnitedHealth Group Incorporated,Healthcare,437017116672,1
+UPS,"United Parcel Service, Inc.",Industrials,152254726144,0
+URI,"United Rentals, Inc.",Industrials,27974287360,0
+UHS,"Universal Health Services, Inc.",Healthcare,10465314816,1
+UNM,Unum Group,Financial Services,8976492544,6
+VFC,V.F. Corporation,Consumer Cyclical,7669386240,4
+VLO,Valero Energy Corporation,Energy,40113926144,10
+VTR,"Ventas, Inc.",Real Estate,18170361856,8
+VRSN,"VeriSign, Inc.",Technology,23077042176,2
+VRSK,"Verisk Analytics, Inc.",Industrials,32718424064,0
+VZ,Verizon Communications Inc.,Communication Services,150544891904,3
+VRTX,Vertex Pharmaceuticals Incorporated,Healthcare,88260493312,1
+V,Visa Inc.,Financial Services,474318766080,6
+VNO,Vornado Realty Trust,Real Estate,3205912320,8
+VMC,Vulcan Materials Company,Basic Materials,27766751232,7
+WMT,Walmart Inc.,Consumer Defensive,415128223744,9
+WBA,"Walgreens Boots Alliance, Inc.",Healthcare,27945963520,1
+WM,"Waste Management, Inc.",Industrials,67067850752,0
+WAT,Waters Corporation,Healthcare,15541775360,1
+WEC,"WEC Energy Group, Inc.",Utilities,28395458560,5
+WFC,Wells Fargo & Company,Financial Services,157180493824,6
+WDC,Western Digital Corporation,Technology,12515935232,2
+WU,The Western Union Company,Financial Services,4366296576,6
+WRK,WestRock Company,Consumer Cyclical,7322756608,4
+WY,Weyerhaeuser Company,Real Estate,22891573248,8
+WHR,Whirlpool Corporation,Consumer Cyclical,8019294208,4
+WMB,"The Williams Companies, Inc.",Energy,37325340672,10
+WYNN,"Wynn Resorts, Limited",Consumer Cyclical,12081933312,4
+XEL,Xcel Energy Inc.,Utilities,34710949888,5
+XRX,Xerox Holdings Corporation,Technology,2272751872,2
+XYL,Xylem Inc.,Industrials,27111596032,0
+YUM,"Yum! Brands, Inc.",Consumer Cyclical,38041419776,4
+ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,30139582464,1
+ZION,"Zions Bancorporation, National Association",Financial Services,4124612608,6
+ZTS,Zoetis Inc.,Healthcare,78055342080,1
+META,"Meta Platforms, Inc.",Communication Services,728660967424,3
+USDEUR,USDEUR,Forex,100000000,11
+USDCAD,USDCAD,Forex,100000000,11
+USDJPY,USDJPY,Forex,100000000,11
+USDGBP,USDGBP,Forex,100000000,11
+USDHKD,USDHKD,Forex,100000000,11
+USDAUD,USDAUD,Forex,100000000,11
+USDCHF,USDCHF,Forex,100000000,11
+SGX_TSI_Iron,SGX_TSI_Iron,SGX_TSI_Iron,100000000,12
+SGX_Coal ,SGX_Coal ,SGX_Coal ,100000000,13
+ICE_Brent_Crude,ICE_Brent_Crude,ICE_Brent_Crude,100000000,14
+Jpx_Dubai_Crude,Jpx_Dubai_Crude,Jpx_Dubai_Crude,100000000,15
+Malaysian_Palm_Oil,Malaysian_Palm_Oil,Malaysian_Palm_Oil,100000000,16
+Jpx_Gold,Jpx_Gold,Jpx_Gold,100000000,17
+T_bill_rate,T_bill_rate,T_bill_rate,100000000,18
+Federal_Rate,Federal_Rate,Federal_Rate,100000000,19
+GSG,S&P GSCI Commodity-Index,GSCI Commodity-Index,10000000,20
+AGG,Core U.S. Aggregate Bond ETF,Core U.S. Aggregate Bond ETF,10000000,21
